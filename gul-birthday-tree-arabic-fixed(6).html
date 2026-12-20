@@ -1,0 +1,1180 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<!-- ===== GUL ke liye BIRTHDAY WEBSITE: Gulab-Wala Ped (Blogger) ===== -->
+<!-- Blogger me: Pages > New page > HTML view me ye poora code paste karein -->
+
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+#navbar-iframe, .Navbar { display: none !important; }
+html, body { margin: 0; }
+
+#bw {
+  position: fixed; inset: 0; z-index: 2147483000;
+  overflow-y: auto; overflow-x: hidden;
+  font-family: 'Poppins', sans-serif; color: #fff;
+  background: linear-gradient(170deg, #3d0f2e 0%, #7a1f4d 45%, #c2456f 100%);
+  scroll-behavior: smooth;
+}
+#bw * { box-sizing: border-box; }
+
+/* ---------- falling petals ---------- */
+#bw-fx { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 1; }
+.bw-petal {
+  position: absolute; top: -30px;
+  background: radial-gradient(circle at 30% 30%, #fff5f9, #ffc1d9 60%, #ff9ec3);
+  border-radius: 150% 0 150% 0;
+  box-shadow: 0 0 6px rgba(255,190,215,.5);
+  animation: bwFall linear forwards, bwSway ease-in-out infinite alternate;
+}
+.bw-rose {
+  position: absolute; top: -40px;
+  animation: bwFall linear forwards, bwSway ease-in-out infinite alternate;
+}
+@keyframes bwFall {
+  0%   { transform: translateY(0) rotate(0deg); opacity: 0; }
+  8%   { opacity: .95; }
+  100% { transform: translateY(112vh) rotate(540deg); opacity: .8; }
+}
+@keyframes bwSway { from { margin-left: -28px; } to { margin-left: 28px; } }
+
+/* ---------- intro ---------- */
+#bw-intro {
+  position: fixed; inset: 0; z-index: 50;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 24px;
+  background: radial-gradient(circle at 50% 38%, #a8325f, #4a1036 70%);
+  transition: opacity 1.1s ease, visibility 1.1s ease;
+}
+#bw-intro.bw-hide { opacity: 0; visibility: hidden; }
+
+/* intro par girti barf (ice) + sakura */
+#bw-ifx { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.bw-ice {
+  position: absolute; top: -30px; color: #e8f7ff;
+  text-shadow: 0 0 8px rgba(190,230,255,.95), 0 0 16px rgba(150,210,255,.6);
+  animation: bwFall linear forwards, bwSway ease-in-out infinite alternate;
+}
+.bw-snow {
+  position: absolute; top: -20px; border-radius: 50%;
+  background: radial-gradient(circle, #ffffff, #d8f1ff 70%);
+  box-shadow: 0 0 9px rgba(200,235,255,.85);
+  animation: bwFall linear forwards, bwSway ease-in-out infinite alternate;
+}
+.bw-bloom { font-size: 76px; animation: bwBloom 3s ease-in-out infinite; filter: drop-shadow(0 6px 18px rgba(255,150,190,.55)); }
+@keyframes bwBloom { 0%,100% { transform: scale(1) rotate(-4deg); } 50% { transform: scale(1.12) rotate(4deg); } }
+.bw-bigrose {
+  width: 150px; height: auto; display: block; margin: 0 auto 6px;
+  transform-origin: 50% 85%;
+  filter: drop-shadow(0 10px 26px rgba(255,80,135,.65));
+  animation: bwRoseOpen 2.2s cubic-bezier(.2,.9,.3,1.2) both, bwRoseFloat 3.2s ease-in-out 2.2s infinite;
+}
+@keyframes bwRoseOpen { from { transform: scale(.05) rotate(-35deg); opacity: 0; } to { transform: scale(1) rotate(0deg); opacity: 1; } }
+@keyframes bwRoseFloat { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-9px) rotate(2deg); } }
+.bw-hb {
+  font-family: 'Dancing Script', cursive; font-size: clamp(42px, 12vw, 80px);
+  margin: 8px 0 0; line-height: 1.1;
+  background: linear-gradient(90deg, #ffd6e7, #fff, #ffd6e7);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: bwFade 1.6s ease both;
+}
+.bw-ar {
+  font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', 'Scheherazade New', serif; unicode-bidi: isolate;
+  font-size: clamp(56px, 17vw, 100px); font-weight: 700; line-height: 1.5;
+  margin: 4px 0 10px; padding: 0 8px;
+}
+.bw-name {
+  font-family: 'Playfair Display', serif; font-size: clamp(54px, 18vw, 110px);
+  margin: 0; color: #ffb7d2; letter-spacing: 3px;
+  text-shadow: 0 6px 30px rgba(255,120,170,.5);
+  animation: bwFade 1.6s .6s ease both;
+}
+.bw-sub { margin: 12px 0 30px; font-weight: 300; opacity: .9; max-width: 320px; line-height: 1.6; animation: bwFade 1.6s 1.2s ease both; }
+@keyframes bwFade { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.bw-btn {
+  border: 0; cursor: pointer; font-family: inherit; font-size: 17px; font-weight: 500;
+  padding: 14px 34px; border-radius: 50px; color: #7a1f4d;
+  background: linear-gradient(135deg, #fff0f6, #ffb7d2);
+  box-shadow: 0 8px 28px rgba(255,140,190,.5);
+  animation: bwFade 1.6s 1.8s ease both; transition: transform .2s;
+}
+.bw-btn:active { transform: scale(.95); }
+#bw-open {
+  font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', 'Scheherazade New', serif; unicode-bidi: isolate;
+  font-size: clamp(22px, 6vw, 28px); font-weight: 700; line-height: 1.6;
+  padding: 10px 30px; max-width: 92vw;
+}
+
+/* ---------- sections ---------- */
+.bw-sec { position: relative; z-index: 2; padding: 64px 20px; max-width: 760px; margin: 0 auto; text-align: center; }
+.bw-title { font-family: 'Playfair Display', serif; font-size: clamp(26px, 6vw, 38px); margin: 0 0 8px; }
+.bw-line { width: 70px; height: 3px; margin: 12px auto 26px; border-radius: 3px; background: linear-gradient(90deg, #ff8fb8, #ffe3ee); }
+.bw-script { font-family: 'Dancing Script', cursive; font-size: clamp(30px, 8vw, 52px); margin: 0; color: #ffc9de; }
+.bw-hint { font-weight: 300; opacity: .92; line-height: 1.7; margin: 0 auto 8px; max-width: 420px; }
+
+/* ---------- hero: aayat + salgirah mubarak ---------- */
+.bw-hero { padding-top: 50px; padding-bottom: 0; }
+.bw-sec2 { padding-top: 34px; }
+#bw-sword + .bw-ar-sm { margin-top: 18px; }
+.bw-ayah-card {
+  padding: 30px 20px 24px; border-radius: 24px; margin-bottom: 0;
+  background: rgba(255,255,255,.1); border: 1px solid rgba(255,214,231,.4);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 16px 40px rgba(0,0,0,.28);
+}
+.bw-ayah {
+  font-family: 'Amiri Quran', 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif; unicode-bidi: isolate; direction: rtl;
+  font-size: clamp(24px, 6.4vw, 34px); line-height: 2.3; color: #fff;
+  text-shadow: 0 2px 14px rgba(255,150,195,.4);
+}
+.bw-ayah-meaning { margin: 14px 0 12px; font-weight: 300; font-size: 15px; line-height: 1.8; opacity: .95; }
+.bw-ayah-ref { margin: 0; font-family: 'Dancing Script', cursive; font-size: 22px; color: #ffc9de; }
+.bw-ar-sm { font-size: clamp(46px, 14vw, 84px); margin: 0 0 6px; padding: 8px 10px; }
+.bw-hero-orn { font-size: 22px; letter-spacing: 8px; opacity: .9; }
+
+/* ---------- Zulfiqar + date of birth ---------- */
+#bw-sword {
+  width: 100%; max-width: 470px; height: auto; display: block; margin: 0 auto 4px; overflow: visible;
+  filter: drop-shadow(0 10px 22px rgba(255,205,120,.45));
+}
+.bw-swtext { font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', 'Scheherazade New', serif; unicode-bidi: isolate; font-size: 24px; font-weight: 700; }
+.bw-shine { animation: bwShine 4.5s ease-in-out infinite; }
+@keyframes bwShine { 0% { transform: translateX(-90px); } 55%, 100% { transform: translateX(520px); } }
+.bw-dob {
+  display: inline-block; margin: 0 0 6px; padding: 14px 28px; border-radius: 20px;
+  background: rgba(255,255,255,.12); border: 1px solid rgba(255,214,231,.4);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+}
+.bw-dob-l { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; opacity: .8; }
+.bw-dob-v { font-family: 'Playfair Display', serif; font-size: 28px; margin: 4px 0 2px; color: #ffd6e7; }
+.bw-dob-s { font-size: 14px; font-weight: 300; opacity: .92; }
+
+/* ---------- 6 frame (avatar + naam) ---------- */
+.bw-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; max-width: 440px; margin: 0 auto; }
+.bw-fr {
+  position: relative; display: flex; flex-direction: column; overflow: hidden;
+  aspect-ratio: 4 / 5; border-radius: 22px; border: 5px solid rgba(255,255,255,.93);
+  box-shadow: 0 14px 34px rgba(0,0,0,.42); transition: transform .3s;
+}
+.bw-fr:hover { transform: translateY(-4px) rotate(-1deg); }
+.bw-art { flex: 1; min-height: 0; display: flex; align-items: flex-end; justify-content: center; padding-top: 10px; }
+.bw-art svg { width: 86%; height: 100%; display: block; }
+.bw-art.bw-photo { padding: 0; }
+.bw-art img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bw-nm {
+  padding: 4px 6px 8px; text-align: center; color: #fff;
+  font-family: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', 'Scheherazade New', serif; unicode-bidi: isolate;
+  font-size: clamp(22px, 6vw, 28px); font-weight: 700; line-height: 1.6;
+  background: linear-gradient(transparent, rgba(60,12,40,.72));
+  text-shadow: 0 2px 8px rgba(0,0,0,.45);
+}
+
+/* ---------- THE TREE ---------- */
+#bw-count {
+  display: inline-block; margin: 10px 0 6px; padding: 7px 18px; border-radius: 40px;
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25);
+  font-size: 14px; letter-spacing: .5px;
+}
+#bw-treewrap { max-width: 460px; margin: 0 auto; }
+#bw-tree { width: 100%; height: auto; display: block; overflow: visible; }
+#bw-tree .bw-br { fill: none; stroke: #5a3326; stroke-linecap: round; }
+#bw-tree .bw-trunk { stroke: #4a281e; }
+.bw-bl { animation: bwTwinkle 3.5s ease-in-out infinite alternate; }
+@keyframes bwTwinkle { from { opacity: .72; } to { opacity: 1; } }
+
+.bw-rz { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.bw-rz .bw-rzin { transform-box: fill-box; transform-origin: center; transition: transform .25s; }
+.bw-rz:hover .bw-rzin { transform: scale(1.2); }
+.bw-rz .bw-glow {
+  fill: rgba(255,255,255,.08); stroke: #fff; stroke-width: 2;
+  transform-box: fill-box; transform-origin: center;
+  animation: bwPulse 2s ease-out infinite;
+}
+@keyframes bwPulse { 0% { transform: scale(.7); opacity: .95; } 100% { transform: scale(1.8); opacity: 0; } }
+.bw-rz.bw-done .bw-glow { display: none; }
+.bw-rz.bw-done .bw-rzin { filter: drop-shadow(0 0 7px #ffd6e7); }
+.bw-tick { display: none; font-size: 11px; }
+.bw-rz.bw-done .bw-tick { display: block; }
+
+#bw-final {
+  margin-top: 22px; font-family: 'Dancing Script', cursive;
+  font-size: clamp(26px, 7vw, 38px); color: #ffd6e7; line-height: 1.4;
+  min-height: 10px;
+}
+
+/* ---------- popup ---------- */
+#bw-pop {
+  position: fixed; inset: 0; z-index: 70; display: none;
+  align-items: center; justify-content: center; padding: 24px;
+  background: rgba(30,5,20,.62);
+}
+#bw-pop.bw-show { display: flex; }
+.bw-popcard {
+  width: 100%; max-width: 380px; text-align: center; padding: 30px 24px;
+  border-radius: 26px; border: 1px solid rgba(255,255,255,.3);
+  background: linear-gradient(160deg, rgba(150,40,95,.96), rgba(70,15,50,.97));
+  box-shadow: 0 24px 60px rgba(0,0,0,.55);
+  animation: bwPop .35s ease both;
+}
+@keyframes bwPop { from { opacity: 0; transform: scale(.8) translateY(20px); } to { opacity: 1; transform: none; } }
+.bw-popicon { font-size: 52px; }
+.bw-popno { font-family: 'Dancing Script', cursive; font-size: 28px; color: #ffc9de; margin: 2px 0 10px; }
+#bw-popmsg { font-size: 17px; line-height: 1.8; font-weight: 300; margin: 0 0 22px; }
+#bw-popclose { animation: none; }
+
+/* ---------- gallery ---------- */
+.bw-gal { position: relative; max-width: 400px; margin: 0 auto; }
+.bw-frame {
+  position: relative; width: 100%; aspect-ratio: 4 / 5; overflow: hidden;
+  border-radius: 22px; border: 6px solid rgba(255,255,255,.92);
+  box-shadow: 0 20px 50px rgba(0,0,0,.45); background: #4a1036;
+}
+.bw-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1s ease; }
+.bw-slide.bw-on { opacity: 1; }
+.bw-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bw-ph {
+  width: 100%; height: 100%; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; font-size: 56px;
+  background: linear-gradient(135deg, #a8325f, #e0698f);
+}
+.bw-ph small { font-size: 13px; margin-top: 10px; opacity: .9; font-family: 'Poppins', sans-serif; }
+.bw-cap {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 14px 14px;
+  background: linear-gradient(transparent, rgba(0,0,0,.62));
+  font-family: 'Dancing Script', cursive; font-size: 24px;
+}
+.bw-nav {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
+  width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer;
+  background: rgba(255,255,255,.88); color: #7a1f4d; font-size: 20px;
+}
+#bw-prev { left: -14px; } #bw-next { right: -14px; }
+#bw-dots { margin-top: 18px; }
+#bw-dots i {
+  display: inline-block; width: 9px; height: 9px; margin: 0 4px; border-radius: 50%;
+  background: rgba(255,255,255,.35); transition: all .3s;
+}
+#bw-dots i.bw-on { background: #ffb7d2; transform: scale(1.4); }
+
+/* ---------- letter ---------- */
+.bw-letter {
+  text-align: left; padding: 34px 26px; border-radius: 22px;
+  background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.24);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 16px 40px rgba(0,0,0,.3);
+}
+#bw-type { white-space: pre-wrap; font-size: 17px; line-height: 1.85; font-weight: 300; min-height: 280px; }
+#bw-type::after { content: '|'; margin-left: 2px; color: #ffb7d2; animation: bwBlink 1s steps(1) infinite; }
+@keyframes bwBlink { 50% { opacity: 0; } }
+.bw-sign { margin-top: 18px; text-align: right; font-family: 'Dancing Script', cursive; font-size: 30px; color: #ffc9de; }
+
+.bw-foot { position: relative; z-index: 2; text-align: center; padding: 30px 20px 60px; font-size: 14px; opacity: .8; }
+
+
+/* ===== PREMIUM ROMANTIC REDESIGN ===== */
+#bw{
+  background:
+    radial-gradient(ellipse at 12% 8%,rgba(255,190,218,.18),transparent 34%),
+    radial-gradient(ellipse at 88% 28%,rgba(255,214,160,.12),transparent 30%),
+    linear-gradient(155deg,#240b20 0%,#511333 34%,#84234e 68%,#3a102f 100%);
+  scrollbar-width:thin; scrollbar-color:#e99ab9 #3b102d;
+}
+#bw:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.18;
+  background-image:radial-gradient(#fff 0.7px,transparent .8px);background-size:34px 34px;
+}
+.bw-sec{max-width:820px;padding:76px 22px;}
+.bw-title{font-size:clamp(29px,7vw,43px);letter-spacing:.2px;text-shadow:0 5px 24px rgba(255,160,195,.2)}
+.bw-line{width:100px;height:3px;background:linear-gradient(90deg,transparent,#ffd6e7,#f3bd72,transparent);box-shadow:0 0 14px rgba(255,190,215,.35)}
+.bw-hint{font-size:14px;max-width:480px;color:#ffeaf2}
+#bw-intro{background:radial-gradient(ellipse at 50% 35%,#b94a78 0%,#681b47 48%,#250b24 100%)}
+#bw-intro:after{content:"✧ ･ﾟ: *✧ ･ﾟ:*";position:absolute;bottom:8%;font-size:13px;letter-spacing:8px;color:#ffe2ee;opacity:.65}
+.bw-bigrose{width:clamp(130px,38vw,185px);filter:drop-shadow(0 12px 34px rgba(255,90,150,.7))}
+.bw-btn{background:linear-gradient(135deg,#fff9f5,#ffd5e5 55%,#f4b5ce);box-shadow:0 10px 32px rgba(255,125,175,.35),inset 0 1px 0 #fff;border:1px solid rgba(255,255,255,.75);transition:transform .25s,box-shadow .25s}
+.bw-btn:hover{transform:translateY(-3px);box-shadow:0 15px 38px rgba(255,125,175,.48)}
+.bw-ayah-card,.bw-dob,.bw-letter{background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.055));border:1px solid rgba(255,220,235,.42);box-shadow:0 22px 55px rgba(13,0,10,.28),inset 0 1px 0 rgba(255,255,255,.18);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.bw-ayah-card{position:relative;overflow:hidden;padding:clamp(26px,6vw,42px) clamp(18px,5vw,34px);border-radius:30px}
+.bw-ayah-card:before,.bw-letter:before{content:"✧";position:absolute;right:18px;top:8px;color:#ffdfeb;font-size:28px;opacity:.7}
+.bw-ayah{line-height:2.15;text-shadow:0 3px 18px rgba(255,160,195,.38)}
+.bw-ayah-meaning{max-width:600px;margin:18px auto;font-size:14px;color:#fff1f6}
+.bw-ayah-ref{font-size:25px}
+.bw-dob{border-radius:22px;padding:17px 32px;min-width:min(280px,90%)}
+.bw-dob-v{font-size:32px;text-shadow:0 3px 18px rgba(255,190,215,.35)}
+#bw-treewrap{position:relative;padding:16px 6px 4px;border-radius:34px;background:radial-gradient(ellipse at 50% 45%,rgba(255,190,220,.13),rgba(255,255,255,.025) 65%,transparent 75%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.15))}
+#bw-tree{overflow:visible}
+#bw-count{padding:10px 22px;background:linear-gradient(120deg,rgba(255,255,255,.17),rgba(255,255,255,.07));border:1px solid rgba(255,225,238,.35);box-shadow:0 8px 24px rgba(0,0,0,.15);font-size:13px;letter-spacing:.6px}
+.bw-rz .bw-rzin{filter:drop-shadow(0 3px 5px rgba(50,0,20,.22))}
+.bw-rz:hover .bw-rzin{transform:scale(1.32) rotate(-5deg)}
+#bw-final{padding:18px 10px;text-shadow:0 4px 20px rgba(255,130,180,.4)}
+.bw-grid{gap:20px;max-width:500px}
+.bw-fr{border:4px solid rgba(255,255,255,.92);border-radius:25px;box-shadow:0 18px 38px rgba(0,0,0,.34),0 0 0 1px rgba(255,210,230,.2);transition:transform .35s,box-shadow .35s}
+.bw-fr:hover{transform:translateY(-7px) scale(1.02);box-shadow:0 24px 45px rgba(0,0,0,.4),0 0 25px rgba(255,170,205,.24)}
+.bw-nm{font-size:clamp(23px,6vw,30px);padding:8px 6px 10px}
+.bw-letter{position:relative;border-radius:28px;padding:clamp(25px,6vw,42px);text-align:left}
+#bw-type{font-size:16px;line-height:2;color:#fff5f8;min-height:280px}
+.bw-sign{font-size:34px}
+.bw-foot{padding:34px 20px 70px;color:#ffe1ed;letter-spacing:.5px}
+.bw-popcard{border-radius:30px;background:linear-gradient(150deg,rgba(167,55,105,.98),rgba(54,10,43,.99));border:1px solid rgba(255,225,238,.5);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 35px rgba(255,130,180,.14)}
+.bw-popicon{filter:drop-shadow(0 5px 12px rgba(255,120,160,.45));animation:bwBloom 2.5s ease-in-out infinite}
+#bw-popmsg{color:#fff4f8;line-height:1.9}
+@media(prefers-reduced-motion:reduce){#bw *,#bw *:before,#bw *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+
+/* ---------- MOBILE-FIRST RESPONSIVE FIXES ---------- */
+html, body {
+  width: 100%; max-width: 100%; min-height: 100%;
+  overflow-x: hidden !important;
+  -webkit-text-size-adjust: 100%;
+}
+#bw {
+  width: 100%; max-width: 100vw;
+  min-height: 100vh; min-height: 100svh;
+  overflow-x: clip; overflow-y: auto;
+  overscroll-behavior-y: contain;
+}
+#bw-intro {
+  width: 100%; min-height: 100vh; min-height: 100svh;
+  height: auto; overflow-x: hidden; overflow-y: auto;
+  justify-content: center;
+  padding: max(24px, env(safe-area-inset-top)) 18px max(28px, env(safe-area-inset-bottom));
+}
+#bw-intro > * { max-width: 100%; }
+.bw-bigrose { width: clamp(118px, 34vw, 170px); max-height: 25svh; object-fit: contain; filter: drop-shadow(0 12px 25px rgba(255,105,160,.58)); }
+.bw-hb { max-width: 100%; overflow-wrap: anywhere; }
+.bw-ar {
+  width: 100%; font-size: clamp(42px, 12vw, 68px);
+  line-height: 1.65; padding-inline: 2px;
+  overflow-wrap: anywhere;
+}
+.bw-sub { width: min(100%, 340px); margin: 10px auto 22px; font-size: 13px; }
+#bw-open { width: min(100%, 390px); white-space: normal; padding: 10px 16px; font-size: clamp(20px, 5.7vw, 26px); }
+.bw-sec { width: 100%; max-width: 820px; padding: 48px clamp(14px, 4vw, 22px); }
+.bw-hero { padding-top: 28px; padding-bottom: 0; }
+.bw-ayah-card { width: 100%; padding: 24px 15px 20px; border-radius: 22px; }
+.bw-ayah { font-size: clamp(23px, 6.2vw, 31px); line-height: 2; overflow-wrap: anywhere; }
+.bw-ayah-meaning { font-size: 13px; line-height: 1.8; }
+.bw-ayah-ref { font-size: 21px; }
+#bw-sword { width: min(100%, 390px); }
+.bw-ar-sm { font-size: clamp(40px, 11vw, 66px); line-height: 1.55; overflow-wrap: anywhere; }
+.bw-title { font-size: clamp(27px, 7vw, 39px); line-height: 1.25; }
+.bw-grid { width: min(100%, 500px); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.bw-fr { min-width: 0; }
+.bw-letter { width: 100%; padding: 24px 18px; }
+#bw-type { font-size: 14px; line-height: 1.9; min-height: 0; overflow-wrap: anywhere; }
+.bw-dob { min-width: 0; width: min(100%, 330px); padding: 15px 18px; }
+.bw-foot { padding: 28px 14px max(40px, env(safe-area-inset-bottom)); }
+.bw-popcard { width: min(92vw, 460px); max-height: 86svh; overflow-y: auto; padding: 24px 18px; }
+#bw-final { max-width: 100%; overflow-wrap: anywhere; }
+
+@media (max-width: 380px) {
+  #bw-intro { padding-inline: 14px; }
+  .bw-ar { font-size: clamp(38px, 11vw, 52px); }
+  #bw-open { font-size: 19px; }
+  .bw-sec { padding-inline: 13px; }
+  .bw-grid { gap: 9px; }
+  .bw-fr { border-width: 3px; border-radius: 16px; }
+  .bw-nm { font-size: 20px; }
+  .bw-ayah-card { padding-inline: 12px; }
+}
+@media (max-height: 700px) and (max-width: 600px) {
+  #bw-intro { justify-content: flex-start; }
+  .bw-bigrose { width: 100px; max-height: 17svh; margin-top: 8px; }
+  .bw-ar { font-size: clamp(38px, 10vw, 54px); margin-top: 0; }
+  .bw-sub { margin-bottom: 14px; }
+}
+@media (min-width: 700px) {
+  #bw-intro { padding: 40px; }
+  .bw-sec { padding-top: 68px; padding-bottom: 68px; }
+}
+
+.bw-rose-label{font-family:'Amiri','Traditional Arabic',serif;font-size:13px;font-weight:700;fill:#fff;paint-order:stroke;stroke:rgba(70,12,43,.8);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+
+/* ---------- 100 languages love message beneath the tree ---------- */
+.bw-love-100{max-width:440px;margin:18px auto 0;padding:13px 12px 15px;border:1px solid rgba(255,214,231,.24);border-radius:18px;background:rgba(255,255,255,.055);}
+.bw-love-heading{font-family:'Dancing Script',cursive;font-size:clamp(20px,5vw,27px);color:#ffd6e7;margin:0 0 10px;text-shadow:0 2px 10px rgba(255,130,180,.35)}
+.bw-love-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px 9px;text-align:left;font-size:8px;line-height:1.45;font-weight:300;color:rgba(255,245,250,.82);overflow-wrap:anywhere}
+.bw-love-grid span{padding:2px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+@media(max-width:360px){.bw-love-grid{font-size:7px;gap:4px 6px}}
+
+
+/* ---------- interactive 100-language gift ---------- */
+.bw-love-gift,.bw-love-card{max-width:390px;margin:22px auto 0;padding:22px 18px;border:1px solid rgba(255,214,231,.32);border-radius:25px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(70,10,45,.28));box-shadow:0 16px 38px rgba(20,0,15,.24);text-align:center}
+.bw-love-gift-title{font-family:'Dancing Script',cursive;font-size:clamp(24px,6vw,32px);color:#ffe0ec;margin-bottom:8px}
+.bw-gift-box{position:relative;width:142px;height:116px;margin:22px auto 6px;animation:bwGiftFloat 2.5s ease-in-out infinite;cursor:pointer;touch-action:manipulation;outline:none}.bw-gift-box:focus-visible{filter:drop-shadow(0 0 9px #ffd6e7)}.bw-gift-box.bw-opening .bw-gift-lid{transform:translate(-9px,-30px) rotate(-18deg);transform-origin:left bottom;transition:transform .55s ease}.bw-gift-box.bw-opening .bw-gift-bow{transform:translateY(-28px) rotate(-18deg);transition:transform .55s ease}
+.bw-gift-front{position:absolute;left:10px;right:10px;bottom:0;height:78px;border-radius:8px 8px 13px 13px;background:linear-gradient(135deg,#ff9cbd,#c52e69);border:2px solid #ffd9e7;display:grid;place-items:center;font-size:30px;box-shadow:0 12px 20px #26081866}
+.bw-gift-ribbon{position:absolute;z-index:2;left:61px;bottom:0;width:20px;height:78px;background:linear-gradient(90deg,#ffe6a8,#fff4d1,#e6ae59)}
+.bw-gift-lid{position:absolute;z-index:3;left:0;top:25px;width:142px;height:27px;border-radius:7px;background:linear-gradient(135deg,#ffd1e1,#ec6798);border:2px solid #fff0f6;box-shadow:0 5px 10px #21061555}
+.bw-gift-lid:before,.bw-gift-lid:after{content:'';position:absolute;width:35px;height:23px;border:6px solid #ffe7ad;border-radius:50% 50% 5px 50%;top:-24px}
+.bw-gift-lid:before{left:34px;transform:rotate(28deg)}.bw-gift-lid:after{right:34px;transform:scaleX(-1) rotate(28deg)}
+.bw-gift-bow{position:absolute;z-index:4;top:0;left:57px;font-size:28px;filter:drop-shadow(0 2px 3px #54132f)}
+@keyframes bwGiftFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.bw-love-gift p{font-size:13px;opacity:.9;margin:8px 0 16px}.bw-love-card[hidden],.bw-love-gift[hidden]{display:none!important}
+.bw-love-count{font-size:12px;letter-spacing:2px;color:#ffd6e7;opacity:.85}.bw-love-language{font-family:'Playfair Display',serif;font-size:23px;color:#ffd6e7;margin:14px 0 12px}
+.bw-love-message{min-height:100px;display:flex;align-items:center;justify-content:center;font-size:clamp(23px,6vw,30px);line-height:1.8;padding:12px 5px;overflow-wrap:anywhere;text-wrap:pretty}
+.bw-love-controls{display:flex;justify-content:space-between;gap:12px;margin-top:18px}.bw-love-nav{border:1px solid #ffd6e7;background:rgba(255,255,255,.1);color:white;border-radius:30px;padding:11px 18px;font:500 14px 'Poppins',sans-serif;cursor:pointer}.bw-love-nav:disabled{opacity:.35;cursor:default}.bw-love-next{background:linear-gradient(135deg,#fff0f6,#ffb7d2);color:#7a1f4d;border:0}
+
+</style>
+
+<div id="bw">
+  <div id="bw-fx"></div>
+
+  <!-- Intro -->
+  <div id="bw-intro">
+    <svg class="bw-bigrose" viewBox="-90 -92 180 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A beautiful blooming pink rose">
+      <defs>
+        <radialGradient id="bwRoseGlow" cx="50%" cy="42%" r="58%"><stop offset="0" stop-color="#ffd5e5" stop-opacity=".72"/><stop offset="1" stop-color="#ff8eb8" stop-opacity="0"/></radialGradient>
+        <linearGradient id="bwPetalOuter" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb2cc"/><stop offset=".42" stop-color="#ed477b"/><stop offset="1" stop-color="#9d174c"/></linearGradient>
+        <linearGradient id="bwPetalMid" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#ffe0e9"/><stop offset=".38" stop-color="#ff729e"/><stop offset="1" stop-color="#c51e59"/></linearGradient>
+        <linearGradient id="bwPetalInner" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc5d8"/><stop offset=".5" stop-color="#ed3e78"/><stop offset="1" stop-color="#8e1245"/></linearGradient>
+        <linearGradient id="bwStem" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1e6c43"/><stop offset=".5" stop-color="#75c76b"/><stop offset="1" stop-color="#245f3d"/></linearGradient>
+        <filter id="bwRoseShadow" x="-60%" y="-60%" width="220%" height="230%"><feGaussianBlur stdDeviation="5"/></filter>
+      </defs>
+      <ellipse cx="0" cy="18" rx="66" ry="73" fill="url(#bwRoseGlow)"/>
+      <ellipse cx="0" cy="117" rx="25" ry="5" fill="#160719" opacity=".22" filter="url(#bwRoseShadow)"/>
+      <!-- graceful stem and leaves -->
+      <path d="M1 38 C-5 65 7 91 1 132" fill="none" stroke="url(#bwStem)" stroke-width="7" stroke-linecap="round"/>
+      <path d="M0 91 C-20 91 -42 78 -48 58 C-25 54 -7 68 0 91Z" fill="#2d8c50" stroke="#a5e28c" stroke-width="1.2"/>
+      <path d="M-4 87 C-22 77 -33 68 -43 61" fill="none" stroke="#b2e89a" stroke-width="1.5" opacity=".8"/>
+      <path d="M2 73 C21 72 42 58 47 38 C25 37 8 51 2 73Z" fill="#43a85b" stroke="#b2e89a" stroke-width="1.2"/>
+      <path d="M7 68 C22 57 34 48 43 41" fill="none" stroke="#c2efa4" stroke-width="1.5" opacity=".8"/>
+      <path d="M1 108 C-12 105 -22 111 -27 123 C-10 128 -1 120 1 108Z" fill="#347d49"/>
+      <!-- layered rose petals -->
+      <path d="M0 48 C-22 51 -53 36 -58 8 C-65 -23 -43 -58 -14 -62 C-4 -84 29 -76 39 -54 C69 -43 73 -7 56 18 C45 43 21 54 0 48Z" fill="url(#bwPetalOuter)" stroke="#ffb5ce" stroke-width="1.8"/>
+      <path d="M-43 5 C-55 -20 -35 -48 -13 -49 C-4 -67 21 -62 30 -44 C52 -35 58 -8 43 13 C28 36 -4 43 -25 27 C-35 21 -42 14 -43 5Z" fill="url(#bwPetalMid)"/>
+      <path d="M-27 -3 C-34 -25 -17 -44 2 -42 C20 -50 39 -31 36 -11 C47 8 26 30 7 31 C-12 36 -31 17 -27 -3Z" fill="#e93470" stroke="#ff9fbd" stroke-width="1.4"/>
+      <path d="M-16 -7 C-21 -24 -5 -36 9 -30 C25 -31 31 -14 23 -2 C29 12 13 24 0 19 C-15 20 -24 5 -16 -7Z" fill="url(#bwPetalInner)"/>
+      <path d="M-6 -8 C-5 -21 12 -24 18 -13 C25 -3 17 10 7 11 C-4 12 -12 2 -6 -8Z" fill="#a9154e"/>
+      <path d="M3 -13 C12 -20 22 -12 19 -3 C17 4 9 7 4 2 C0 -2 0 -8 3 -13Z" fill="#ff9fbd"/>
+      <!-- delicate petal highlights -->
+      <path d="M-48 -7 C-48 -30 -32 -48 -13 -51" fill="none" stroke="#ffe3ec" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+      <path d="M-32 20 C-17 42 11 44 30 28" fill="none" stroke="#ffb7ce" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+      <path d="M26 -45 C45 -34 51 -13 44 1" fill="none" stroke="#ffd5e3" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+      <g fill="#fff5fa"><circle cx="-52" cy="-53" r="2.8"/><circle cx="54" cy="-39" r="2"/><circle cx="48" cy="34" r="2.4"/><circle cx="-57" cy="30" r="1.8"/></g>
+      <path d="M-61 -69 l3 -7 3 7 7 3 -7 3 -3 7 -3 -7 -7 -3Z" fill="#ffe6ef" opacity=".9"/>
+      <path d="M57 -64 l2 -5 2 5 5 2 -5 2 -2 5 -2 -5 -5 -2Z" fill="#ffe6ef" opacity=".8"/>
+    </svg>
+    <h1 class="bw-hb bw-ar" dir="rtl" lang="ur">سَالْگِرَہ مُبَارَک گُل</h1>
+    <h2 class="bw-name" id="bw-n1" style="display:none"></h2>
+    <p class="bw-sub">Ek gulab, ek dua, aur bahut sara pyaar, sirf aapke liye 🌹</p>
+    <button class="bw-btn" id="bw-open" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</button>
+    <div id="bw-ifx"></div>
+  </div>
+
+  <!-- Hero: Quran ki aayat + Arabic salgirah mubarak -->
+  <div class="bw-sec bw-hero">
+    <div class="bw-ayah-card">
+      <div class="bw-ayah" dir="rtl" lang="ar">﴿ وَمِنْ ءَايَٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَءَايَٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾</div>
+      <p class="bw-ayah-meaning">Aur Allah ki nishaniyon me se ek ye hai ke us ne tumhare liye tumhi me se jode paida kiye, taake tum unke paas sukoon pao, aur us ne tumhare darmiyan mohabbat aur rehmat rakh di. Beshak is me ghaur-o-fikr karne walon ke liye nishaniyan hain.</p>
+      <p class="bw-ayah-ref">Surah Ar-Rum, Ayat 21</p>
+    </div>
+  </div>
+
+  <!-- Zulfiqar + salgirah mubarak + date of birth -->
+  <div class="bw-sec bw-sec2">
+    <!-- Zulfiqar -->
+    <svg id="bw-sword" viewBox="0 0 470 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hazrat Ali ki Zulfiqar">
+      <defs>
+        <linearGradient id="bw-steel" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fbfdff"/>
+          <stop offset=".45" stop-color="#c6cfdb"/>
+          <stop offset="1" stop-color="#7d8b9d"/>
+        </linearGradient>
+        <linearGradient id="bw-gold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fff2bd"/>
+          <stop offset=".5" stop-color="#e8bb4c"/>
+          <stop offset="1" stop-color="#a47819"/>
+        </linearGradient>
+        <linearGradient id="bw-sh" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+          <stop offset=".5" stop-color="#fff" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <clipPath id="bw-bladeclip">
+          <path d="M84 42 L380 42 C405 42 425 38 448 28 L406 66 L448 104 C425 94 405 90 380 90 L84 90 Z"/>
+        </clipPath>
+      </defs>
+
+      <!-- daste ka sira (pommel) aur grip -->
+      <circle cx="16" cy="66" r="13" fill="url(#bw-gold)" stroke="#8a6218" stroke-width="1.5"/>
+      <rect x="22" y="54" width="52" height="24" rx="5" fill="#4a1d1d" stroke="#2c0e0e" stroke-width="1.5"/>
+      <path d="M34 54 V78 M46 54 V78 M58 54 V78" stroke="url(#bw-gold)" stroke-width="3"/>
+
+      <!-- crossguard -->
+      <rect x="70" y="36" width="16" height="60" rx="8" fill="url(#bw-gold)" stroke="#8a6218" stroke-width="1.5"/>
+      <circle cx="78" cy="34" r="9" fill="url(#bw-gold)" stroke="#8a6218" stroke-width="1.5"/>
+      <circle cx="78" cy="98" r="9" fill="url(#bw-gold)" stroke="#8a6218" stroke-width="1.5"/>
+
+      <!-- blade: aage se do-nok (Zulfiqar) -->
+      <path d="M84 42 L380 42 C405 42 425 38 448 28 L406 66 L448 104 C425 94 405 90 380 90 L84 90 Z"
+            fill="url(#bw-steel)" stroke="#5d6b7d" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M98 47 H378 V85 H98 Z" fill="none" stroke="#7a889b" stroke-width="1.1" opacity=".65"/>
+
+      <!-- talwar par likha hua -->
+      <text x="239.9" y="73.9" text-anchor="middle" direction="rtl" lang="ur" class="bw-swtext"
+            fill="#ffffff" opacity=".75" textLength="262" lengthAdjust="spacingAndGlyphs">وِلَادَتِ شیرِ خُدا مُبَارَک</text>
+      <text x="239" y="73" text-anchor="middle" direction="rtl" lang="ur" class="bw-swtext"
+            fill="#3b1f33" textLength="262" lengthAdjust="spacingAndGlyphs">وِلَادَتِ شیرِ خُدا مُبَارَک</text>
+
+      <!-- chamakti hui roshni -->
+      <g clip-path="url(#bw-bladeclip)">
+        <rect class="bw-shine" x="0" y="20" width="70" height="100" fill="url(#bw-sh)"/>
+      </g>
+    </svg>
+    <h2 class="bw-hb bw-ar bw-ar-sm" dir="rtl" lang="ur">سَالْگِرَہ مُبَارَک گُل</h2>
+    <div class="bw-hero-orn">🌹 🌸 🌹</div>
+    <h2 class="bw-title" id="bw-n2" style="display:none"></h2>
+    <div class="bw-line"></div>
+
+    <!-- Date of birth -->
+    <div class="bw-dob">
+      <div class="bw-dob-l">Tareekh-e-Padaish</div>
+      <div class="bw-dob-v" id="bw-dobv"></div>
+      <div class="bw-dob-s" id="bw-dobs"></div>
+    </div>
+
+  </div>
+
+  <!-- Rose Tree -->
+  <div class="bw-sec">
+    <h2 class="bw-title">Gul ka Gulshan 🌸</h2>
+    <div class="bw-line"></div>
+    <p class="bw-hint">Ye ped maine sirf aapke liye sajaya hai. Har gulab ko aahista se chhuiye, usme mera ek ehsaas aapka intezaar kar raha hai 💖</p>
+    <div id="bw-count"></div>
+
+    <div id="bw-treewrap">
+      <svg id="bw-tree" viewBox="0 0 400 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sakura ka ped jis par gulab khile hain">
+        <defs>
+          <radialGradient id="bw-bg1" cx="50%" cy="40%" r="60%">
+            <stop offset="0%" stop-color="#ffd6e7" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#ffd6e7" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="bw-bl1" cx="35%" cy="35%" r="70%">
+            <stop offset="0%" stop-color="#fff6fa"/>
+            <stop offset="60%" stop-color="#ffc4da"/>
+            <stop offset="100%" stop-color="#ff9ec3"/>
+          </radialGradient>
+          <g id="bw-roseg">
+            <path d="M-2 10 C-10 15 -17 11 -18 4 C-11 4 -6 6 -2 10Z" fill="#3f9a4f"/>
+            <path d="M2 10 C10 15 17 11 18 4 C11 4 6 6 2 10Z" fill="#3f9a4f"/>
+            <circle r="14" fill="#c81e4a"/>
+            <path d="M-12 -4 C-6 -14 8 -14 12 -4 C14 6 4 13 -2 12 C-12 10 -14 2 -12 -4Z" fill="#e0345f"/>
+            <circle r="8.5" fill="#b3173f"/>
+            <path d="M-6 -2 C-4 -8 5 -8 6 -1 C6 5 -2 7 -5 3" fill="none" stroke="#ffb3c8" stroke-width="1.3" stroke-linecap="round"/>
+            <path d="M-2 0 C-1 -3 3 -3 3 0 C3 2 0 3 -1 1" fill="none" stroke="#ffb3c8" stroke-width="1.1" stroke-linecap="round"/>
+          </g>
+        </defs>
+
+        <!-- soft glow behind crown -->
+        <ellipse cx="200" cy="230" rx="200" ry="250" fill="url(#bw-bg1)"/>
+
+        <!-- ground -->
+        <ellipse cx="200" cy="560" rx="150" ry="14" fill="#2b0a1f" opacity=".55"/>
+
+        <!-- trunk -->
+        <path class="bw-br bw-trunk" d="M200 560 C195 500 207 440 200 370 C197 320 203 260 200 195" stroke-width="26"/>
+        <path class="bw-br bw-trunk" d="M200 560 C195 500 207 440 200 370 C197 320 203 260 200 195" stroke-width="14" style="stroke:#6b3b2c"/>
+
+        <!-- branches (blossoms inko follow karte hain) -->
+        <g id="bw-branches">
+          <path class="bw-br" data-b="1" d="M200 445 C160 435 110 405 70 335" stroke-width="10"/>
+          <path class="bw-br" data-b="1" d="M200 430 C245 425 295 395 330 325" stroke-width="10"/>
+          <path class="bw-br" data-b="1" d="M200 335 C160 325 120 285 95 220" stroke-width="8"/>
+          <path class="bw-br" data-b="1" d="M200 320 C245 310 285 275 305 210" stroke-width="8"/>
+          <path class="bw-br" data-b="1" d="M200 235 C185 195 165 155 150 115" stroke-width="6"/>
+          <path class="bw-br" data-b="1" d="M200 220 C220 185 245 145 255 105" stroke-width="6"/>
+          <path class="bw-br" data-b="1" d="M200 195 C198 145 202 95 200 55" stroke-width="5"/>
+          <!-- chhoti tehniyan -->
+          <path class="bw-br" data-b="1" d="M135 408 C118 410 100 400 88 385" stroke-width="4"/>
+          <path class="bw-br" data-b="1" d="M268 400 C285 402 303 392 316 376" stroke-width="4"/>
+          <path class="bw-br" data-b="1" d="M150 300 C132 296 118 282 112 266" stroke-width="3.5"/>
+          <path class="bw-br" data-b="1" d="M258 288 C276 284 290 270 296 254" stroke-width="3.5"/>
+          <path class="bw-br" data-b="1" d="M180 170 C165 168 150 158 144 145" stroke-width="3"/>
+          <path class="bw-br" data-b="1" d="M222 160 C238 158 252 148 258 135" stroke-width="3"/>
+        </g>
+
+        <!-- sakura blossoms (JS bharta hai) -->
+        <g id="bw-blossoms"></g>
+
+        <!-- roses (JS bharta hai) -->
+        <g id="bw-roses"></g>
+      </svg>
+    </div>
+
+    <div class="bw-love-gift" id="bw-love-gift">
+      <div class="bw-love-gift-title">A little gift for you, Gul 💝</div>
+      <div class="bw-gift-box" id="bw-gift-open" role="button" tabindex="0" aria-label="Open Gul's gift" ><div class="bw-gift-lid"><i></i></div><div class="bw-gift-ribbon"></div><div class="bw-gift-front">💗</div><div class="bw-gift-bow">🎀</div></div>
+    </div>
+    <div id="bw-love-source" hidden><div class="bw-love-grid">
+        <span>English — I love you, my heart Gul</span>
+        <span>Arabic — أحبك يا قلبي يا غُل</span>
+        <span>Urdu — میں تم سے پیار کرتا ہوں، میری جان گُل</span>
+        <span>Hindi — मैं तुमसे प्यार करता हूँ, मेरी जान गुल</span>
+        <span>Persian — دوستت دارم، قلب من گل</span>
+        <span>Turkish — Seni seviyorum, kalbim Gul</span>
+        <span>French — Je t’aime, mon cœur Gul</span>
+        <span>Spanish — Te amo, mi corazón Gul</span>
+        <span>Portuguese — Eu te amo, meu coração Gul</span>
+        <span>Italian — Ti amo, cuore mio Gul</span>
+        <span>German — Ich liebe dich, mein Herz Gul</span>
+        <span>Dutch — Ik hou van je, mijn hart Gul</span>
+        <span>Russian — Я люблю тебя, сердце моё, Гул</span>
+        <span>Ukrainian — Я кохаю тебе, моє серце, Гул</span>
+        <span>Greek — Σ’ αγαπώ, καρδιά μου Γκιούλ</span>
+        <span>Hebrew — אני אוהב אותך, לב שלי גול</span>
+        <span>Chinese — 我爱你，我的心上人古尔</span>
+        <span>Japanese — 愛してるよ、私の心、グル</span>
+        <span>Korean — 사랑해, 내 마음 굴</span>
+        <span>Bengali — আমি তোমাকে ভালোবাসি, আমার হৃদয় গুল</span>
+        <span>Punjabi — ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ, ਮੇਰੀ ਜਾਨ ਗੁਲ</span>
+        <span>Gujarati — હું તને પ્રેમ કરું છું, મારા દિલ ગુલ</span>
+        <span>Marathi — माझं तुझ्यावर प्रेम आहे, माझ्या हृदया गुल</span>
+        <span>Tamil — நான் உன்னை காதலிக்கிறேன், என் இதயமே குல்</span>
+        <span>Telugu — నేను నిన్ను ప్రేమిస్తున్నాను, నా హృదయం గుల్</span>
+        <span>Kannada — ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ, ನನ್ನ ಹೃದಯ ಗುಲ್</span>
+        <span>Malayalam — ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു, എന്റെ ഹൃദയമേ ഗുൽ</span>
+        <span>Sinhala — මම ඔයාට ආදරෙයි, මගේ හදවත ගුල්</span>
+        <span>Nepali — म तिमीलाई माया गर्छु, मेरो मुटु गुल</span>
+        <span>Pashto — زه له تا سره مینه لرم، زما د زړه ګل</span>
+        <span>Kurdish — Ez ji te hez dikim, dilê min Gul</span>
+        <span>Azerbaijani — Səni sevirəm, ürəyim Gul</span>
+        <span>Uzbek — Men seni sevaman, yuragim Gul</span>
+        <span>Kazakh — Мен сені сүйемін, жүрегім Гүл</span>
+        <span>Kyrgyz — Мен сени сүйөм, жүрөгүм Гүл</span>
+        <span>Tajik — Ман туро дӯст медорам, дили ман Гул</span>
+        <span>Indonesian — Aku cinta kamu, hatiku Gul</span>
+        <span>Malay — Saya cintakan awak, hatiku Gul</span>
+        <span>Filipino — Mahal kita, puso ko Gul</span>
+        <span>Vietnamese — Anh yêu em, trái tim anh Gul</span>
+        <span>Thai — ฉันรักเธอ หัวใจของฉัน กุล</span>
+        <span>Lao — ຂ້ອຍຮັກເຈົ້າ ຫົວໃຈຂອງຂ້ອຍ Gul</span>
+        <span>Khmer — ខ្ញុំស្រឡាញ់អ្នក បេះដូងរបស់ខ្ញុំ Gul</span>
+        <span>Myanmar — မင်းကိုချစ်တယ်၊ ငါ့နှလုံးသား Gul</span>
+        <span>Mongolian — Би чамд хайртай, зүрх минь Гүл</span>
+        <span>Swahili — Nakupenda, moyo wangu Gul</span>
+        <span>Amharic — እወድሻለሁ፣ ልቤ ጉል</span>
+        <span>Somali — Waan ku jeclahay, qalbigayga Gul</span>
+        <span>Hausa — Ina sonki, zuciyata Gul</span>
+        <span>Yoruba — Mo nifẹ rẹ, ọkàn mi Gul</span>
+        <span>Igbo — Ahụrụ m gị n’anya, obi m Gul</span>
+        <span>Zulu — Ngiyakuthanda, inhliziyo yami Gul</span>
+        <span>Xhosa — Ndiyakuthanda, ntliziyo yam Gul</span>
+        <span>Afrikaans — Ek is lief vir jou, my hart Gul</span>
+        <span>Shona — Ndinokuda, moyo wangu Gul</span>
+        <span>Kinyarwanda — Ndagukunda, mutima wanjye Gul</span>
+        <span>Kirundi — Ndagukunda, mutima wanje Gul</span>
+        <span>Malagasy — Tiako ianao, ry foko Gul</span>
+        <span>Sesotho — Kea u rata, pelo ea ka Gul</span>
+        <span>Setswana — Ke a go rata, pelo ya me Gul</span>
+        <span>Chichewa — Ndimakukonda, mtima wanga Gul</span>
+        <span>Spanish (Latin America) — Te quiero, corazón mío Gul</span>
+        <span>Catalan — T’estimo, cor meu Gul</span>
+        <span>Galician — Quérote, meu corazón Gul</span>
+        <span>Basque — Maite zaitut, nire bihotza Gul</span>
+        <span>Romanian — Te iubesc, inima mea Gul</span>
+        <span>Polish — Kocham cię, moje serce Gul</span>
+        <span>Czech — Miluji tě, moje srdce Gul</span>
+        <span>Slovak — Ľúbim ťa, moje srdce Gul</span>
+        <span>Slovenian — Ljubim te, moje srce Gul</span>
+        <span>Croatian — Volim te, srce moje Gul</span>
+        <span>Serbian — Волим те, срце моје, Гул</span>
+        <span>Bosnian — Volim te, srce moje Gul</span>
+        <span>Bulgarian — Обичам те, сърце мое, Гул</span>
+        <span>Macedonian — Те сакам, срце мое, Гул</span>
+        <span>Albanian — Të dua, zemra ime Gul</span>
+        <span>Hungarian — Szeretlek, szívem Gul</span>
+        <span>Finnish — Rakastan sinua, sydämeni Gul</span>
+        <span>Swedish — Jag älskar dig, mitt hjärta Gul</span>
+        <span>Norwegian — Jeg elsker deg, hjertet mitt Gul</span>
+        <span>Danish — Jeg elsker dig, mit hjerte Gul</span>
+        <span>Icelandic — Ég elska þig, hjartað mitt Gul</span>
+        <span>Irish — Tá grá agam duit, a chroí Gul</span>
+        <span>Welsh — Rwy’n dy garu di, fy nghalon Gul</span>
+        <span>Scottish Gaelic — Tha gaol agam ort, mo chridhe Gul</span>
+        <span>Estonian — Ma armastan sind, mu süda Gul</span>
+        <span>Latvian — Es tevi mīlu, mana sirds Gul</span>
+        <span>Lithuanian — Aš tave myliu, mano širdie Gul</span>
+        <span>Georgian — მიყვარხარ, ჩემო გულო, გულ</span>
+        <span>Armenian — Ես քեզ սիրում եմ, իմ սիրտ Գուլ</span>
+        <span>French Creole — Mwen renmen ou, kè mwen Gul</span>
+        <span>Haitian Creole — Mwen renmen ou, kè mwen Gul</span>
+        <span>Esperanto — Mi amas vin, mia koro Gul</span>
+        <span>Latin — Te amo, cor meum Gul</span>
+        <span>Luxembourgish — Ech hunn dech gär, mäin Häerz Gul</span>
+        <span>Maltese — Inħobbok, qalbi Gul</span>
+        <span>Frisian — Ik hâld fan dy, myn hert Gul</span>
+        <span>Javanese — Aku tresna karo kowe, atiku Gul</span>
+        <span>Sundanese — Abdi bogoh ka anjeun, haté abdi Gul</span>
+        <span>Odia — ମୁଁ ତୁମକୁ ଭଲ ପାଏ, ମୋ ହୃଦୟ ଗୁଲ</span>
+      </div></div>
+    <div class="bw-love-card" id="bw-love-card" hidden>
+      <div class="bw-love-count" id="bw-love-count">1 / 100</div>
+      <div class="bw-love-language" id="bw-love-language">English</div>
+      <div class="bw-love-message" id="bw-love-message"></div>
+      <div class="bw-love-controls"><button class="bw-love-nav" id="bw-love-prev" disabled>← Back</button><button class="bw-love-nav bw-love-next" id="bw-love-next">Next ❤️</button></div>
+    </div>
+
+    <div id="bw-final"></div>
+  </div>
+
+  <!-- Letter -->
+  <div class="bw-sec" id="bw-lsec">
+    <h2 class="bw-title">Gul ke Naam, Ek Khat 💌</h2>
+    <div class="bw-line"></div>
+    <div class="bw-letter">
+      <div id="bw-type"></div>
+      <div class="bw-sign" id="bw-sign"></div>
+    </div>
+  </div>
+
+  <div class="bw-foot">Made with ❤️ for Gul</div>
+
+  <!-- Message popup -->
+  <div id="bw-pop">
+    <div class="bw-popcard">
+      <div class="bw-popicon">🌹</div>
+      <div class="bw-popno" id="bw-popno"></div>
+      <p id="bw-popmsg"></p>
+      <button class="bw-btn" id="bw-popclose">Dil ko chhu gaya 💖</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  /* =====================================================
+     ✏️ YAHAN APNI DETAILS BADLEIN (sirf ye CONFIG hissa)
+     ===================================================== */
+  var C = {
+    herName:   "Gul",
+    fromName:  "Aapka ___",        // Apna naam likhein
+    /* Gul ki padaish: 13 Rajab (Islami/Hijri tareekh). Rajab = 7vaan mahina */
+    dobText: "13 Rajab",           // Timer ke upar ye dikhega. Poori janam-tareekh bhi likh sakte hain
+    dobLine: "Wo mubarak din, jab ye gulab is duniya me khila 🌹",   // 13 Rajab ke neeche wali line
+    hijriMonth: 7,
+    hijriDay:   13,
+    /* Aapke yahan chaand Saudi (Umm al-Qura) calendar se kitne din baad dikhta hai: 0, 1 ya 2.
+       India/Pakistan me aksar 1 hota hai. Is saal 13 Rajab = 23 Dec 2026 dikhana chahiye.
+       Agar date ek din aage-peeche lage to is number ko badal kar dekhein. */
+    hijriOffset: 1,
+    /* Purane browser ke liye backup Gregorian tareekh */
+    fallbackMonth: 12,
+    fallbackDay:   23,
+    /* 6 frame: avatar + Arabic naam. Asli photo lagani ho to neeche photos me
+       usi tarteeb se (Gul, Kaif, Baharegul, Zaid, Umer, Ali) Blogger photo ke link daalein.
+       Jis frame ki photo na ho, usme avatar hi dikhega. */
+    photos: [
+      // "https://blogger.googleusercontent.com/img/....jpg",
+    ],
+    people: [
+      { name: "گُل",         type: "girl", hij: "#ff8fb8", cloth: "#d94f7a", bg: ["#ffd9e8", "#ff9ec3"] },
+      { name: "کَیْف",        type: "boy",  beard: true, cloth: "#1e9aa6", bg: ["#d1f3f6", "#79cfd8"] },
+      { name: "بہارِ گُل",    type: "girl", hij: "#b79cff", cloth: "#7b5fd6", bg: ["#e6dcff", "#b79cff"] },
+      { name: "زَیْد",        type: "boy",  cloth: "#3b82d6", bg: ["#d6e8ff", "#8dbbf2"] },
+      { name: "عُمَر",        type: "boy",  cloth: "#2f9e6b", bg: ["#d4f5e5", "#7fd3aa"] },
+      { name: "عَلِی",        type: "boy",  cloth: "#e0883a", bg: ["#ffe6cc", "#f5b27a"] }
+    ],
+
+    /* Har gulab ka paigham. Neeche ke 7 gulabon ke liye 7 messages.
+       Messages badalna ho to bas yahan text change karein. */
+    roseMessages: [
+      "Jis din aap meri zindagi me aayi, us din se har din mere liye ek tohfa hai. Shukriya, Gul.",
+      "Aapki muskurahat sakura ki pehli kali jaisi hai. Dekhte hi dil khil jata hai. 🌸",
+      "Aapka naam Gul hai, aur mere liye aap meri zindagi ka sabse khoobsurat gulab hain. 🌹",
+      "Aapke saath guzra har lamha meri sabse haseen yaad hai, aur main dua karta hoon ki aisi yaadein bante rahein.",
+      "Roz Allah se dua karta hoon ki hamara saath hamesha izzat, pyaar aur sukoon se bhara rahe, in sha Allah.",
+      "Aap wo hain jinke saath khamoshi bhi sukoon deti hai. Allah aapko hamesha mehfooz rakhe, aameen.",
+      "Sabse upar wala gulab: Happy Birthday, Gul! Allah aapko lambi umar, sehat aur beshumar khushiyan ata farmaye, aameen. 🎂"
+    ],
+
+    finalMessage: "Saare gulab khul gaye... bilkul aapki tarah, har baat me khoobsurat. Salgirah mubarak, meri Gul. 🌹🌸",
+
+    letter:
+      "Meri pyaari {name},\n\n" +
+      "Aaj ka din sirf ek tareekh nahi, mere liye shukrana ka din hai. " +
+      "Allah ne meri zindagi me aapko likh diya, ye meri sabse khoobsurat dua ka jawab hai.\n\n" +
+      "Aapko cherry blossom pasand hain, aur mujhe lagta hai aap khud usi ki tarah ho: " +
+      "nazuk, pyaari, aur jahan se guzro wahan sab kuch haseen kar dene wali. " +
+      "Aapko gulab pasand hain, aur aapka naam hi Gul hai, to samajh lijiye ke meri duniya me bahar ka matlab aap hain.\n\n" +
+      "Main wada karta hoon ki izzat, pyaar aur sabr ke saath aapka saath nibhaunga, in sha Allah. " +
+      "Allah aapko lambi umar, sehat aur dher saari khushiyan ata farmaye.\n\n" +
+      "Salgirah mubarak ho, meri Gul. 🌹"
+  };
+
+  /* Gulabon ki jagah (tree ke andar). Naya gulab chahiye to yahan ek {x, y}
+     badhayein aur roseMessages me ek message. */
+  var ROSES = [
+    { x: 200, y: 65,  name: "بہارِ گُل" }, // Baharegul - sabse upar
+    { x: 125, y: 165, name: "گُل" },       // Gul - Baharegul ke neeche
+    { x: 275, y: 165, name: "کائف" },     // Kaif - Gul ke saath
+    { x: 75,  y: 285, name: "زید" },      // Zaid
+    { x: 200, y: 300, name: "عُمَر" },     // Umer
+    { x: 325, y: 285, name: "عَلِی" },     // Ali
+    { x: 200, y: 410, name: "احمد" }      // Ahmed
+  ];
+  /* ===================== CONFIG END ===================== */
+
+  function $(id) { return document.getElementById(id); }
+  var root = $("bw");
+  var NS = "http://www.w3.org/2000/svg";
+
+  $("bw-n1").textContent = C.herName;
+  $("bw-n2").textContent = C.herName;
+  $("bw-sign").textContent = C.fromName;
+
+  /* ---------- falling petals + roses ---------- */
+  var fx = $("bw-fx");
+
+  function petal() {
+    var p = document.createElement("span");
+    var size = 9 + Math.random() * 12;
+    var fall = 8 + Math.random() * 8;
+    p.className = "bw-petal";
+    p.style.width = size + "px";
+    p.style.height = (size * 0.8) + "px";
+    p.style.left = Math.random() * 100 + "vw";
+    p.style.animationDuration = fall + "s, " + (2 + Math.random() * 3) + "s";
+    fx.appendChild(p);
+    setTimeout(function () { if (p.parentNode) { p.parentNode.removeChild(p); } }, fall * 1000 + 500);
+  }
+
+  function roseFall() {
+    var r = document.createElement("span");
+    var fall = 9 + Math.random() * 7;
+    r.className = "bw-rose";
+    r.textContent = Math.random() > 0.35 ? "🌹" : "🌸";
+    r.style.left = Math.random() * 100 + "vw";
+    r.style.fontSize = (18 + Math.random() * 16) + "px";
+    r.style.animationDuration = fall + "s, " + (3 + Math.random() * 3) + "s";
+    fx.appendChild(r);
+    setTimeout(function () { if (r.parentNode) { r.parentNode.removeChild(r); } }, fall * 1000 + 500);
+  }
+
+  setInterval(petal, 300);
+  setInterval(roseFall, 2400);
+
+  /* ---------- intro: barf (ice) + cherry blossom ---------- */
+  var ifx = $("bw-ifx");
+
+  function drop(el, fall) {
+    el.style.left = Math.random() * 100 + "%";
+    el.style.animationDuration = fall + "s, " + (2 + Math.random() * 3) + "s";
+    ifx.appendChild(el);
+    setTimeout(function () { if (el.parentNode) { el.parentNode.removeChild(el); } }, fall * 1000 + 500);
+  }
+
+  function introPetal() {
+    var p = document.createElement("span");
+    var size = 10 + Math.random() * 13;
+    p.className = "bw-petal";
+    p.style.width = size + "px";
+    p.style.height = (size * 0.8) + "px";
+    drop(p, 7 + Math.random() * 6);
+  }
+
+  function introIce() {
+    var el = document.createElement("span");
+    if (Math.random() > 0.5) {
+      var s = 4 + Math.random() * 6;
+      el.className = "bw-snow";
+      el.style.width = s + "px";
+      el.style.height = s + "px";
+    } else {
+      var glyphs = ["❄", "❅", "❆"];
+      el.className = "bw-ice";
+      el.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+      el.style.fontSize = (12 + Math.random() * 16) + "px";
+    }
+    drop(el, 8 + Math.random() * 7);
+  }
+
+  var tPetal = setInterval(introPetal, 230);
+  var tIce = setInterval(introIce, 200);
+  var k0;
+  for (k0 = 0; k0 !== 16; k0++) {
+    setTimeout(introPetal, k0 * 140);
+    setTimeout(introIce, k0 * 120);
+  }
+
+  function shower() {
+    var i;
+    for (i = 0; i !== 45; i++) { setTimeout(petal, i * 60); }
+    for (i = 0; i !== 10; i++) { setTimeout(roseFall, i * 220); }
+  }
+
+  /* ---------- intro ---------- */
+  $("bw-open").addEventListener("click", function () {
+    clearInterval(tPetal);
+    clearInterval(tIce);
+    $("bw-intro").className = "bw-hide";
+    shower();
+    root.scrollTop = 0;
+  });
+
+  /* ---------- date of birth ---------- */
+  function setDob() {
+    $("bw-dobv").textContent = C.dobText;
+    $("bw-dobs").textContent = C.dobLine;
+  }
+  setDob();
+
+
+  /* ---------- TREE: blossoms ---------- */
+  var gBl = $("bw-blossoms");
+  var branches = document.querySelectorAll("#bw-branches path");
+  var b, j;
+
+  function addBlossom(x, y, big) {
+    var r = (big ? 6 : 4) + Math.random() * 5;
+    var c = document.createElementNS(NS, "circle");
+    c.setAttribute("cx", x.toFixed(1));
+    c.setAttribute("cy", y.toFixed(1));
+    c.setAttribute("r", r.toFixed(1));
+    c.setAttribute("fill", "url(#bw-bl1)");
+    c.setAttribute("class", "bw-bl");
+    c.style.animationDelay = (Math.random() * 3).toFixed(2) + "s";
+    gBl.appendChild(c);
+    if (Math.random() > 0.55) {
+      var d = document.createElementNS(NS, "circle");
+      d.setAttribute("cx", x.toFixed(1));
+      d.setAttribute("cy", y.toFixed(1));
+      d.setAttribute("r", "1.6");
+      d.setAttribute("fill", "#e0568a");
+      gBl.appendChild(d);
+    }
+  }
+
+  for (b = 0; b !== branches.length; b++) {
+    var len = branches[b].getTotalLength();
+    var n = Math.floor(len / 6);
+    for (j = 0; j !== n; j++) {
+      var at = len * (0.15 + Math.random() * 0.85);
+      var pt = branches[b].getPointAtLength(at);
+      addBlossom(pt.x + (Math.random() - 0.5) * 30, pt.y + (Math.random() - 0.5) * 30, false);
+    }
+  }
+  /* crown ko aur ghana banane ke liye */
+  for (j = 0; j !== 70; j++) {
+    var ang = Math.random() * Math.PI * 2;
+    var rad = Math.sqrt(Math.random());
+    addBlossom(200 + Math.cos(ang) * rad * 175, 215 + Math.sin(ang) * rad * 175 * 1.05, true);
+  }
+
+  /* ---------- TREE: roses + popup ---------- */
+  var gRz = $("bw-roses");
+  var openedCount = 0;
+  var total = ROSES.length;
+
+  function updateCount() {
+    $("bw-count").textContent = openedCount + " / " + total + " gulab khule 🌹";
+  }
+  updateCount();
+
+  var pop = $("bw-pop");
+  function openPop(i) {
+    $("bw-popno").textContent = ROSES[i].name;
+    $("bw-popmsg").textContent = C.roseMessages[i] || "Aap mere liye bahut khaas hain. 💖";
+    pop.className = "bw-show";
+  }
+  function closePop() { pop.className = ""; }
+  $("bw-popclose").addEventListener("click", closePop);
+  pop.addEventListener("click", function (e) { if (e.target === pop) { closePop(); } });
+
+  function makeRose(i) {
+    var spot = ROSES[i];
+    var g = document.createElementNS(NS, "g");
+    g.setAttribute("class", "bw-rz");
+    g.setAttribute("transform", "translate(" + spot.x + " " + spot.y + ")");
+    g.setAttribute("role", "button");
+    g.setAttribute("tabindex", "0");
+    g.setAttribute("aria-label", ROSES[i].name);
+
+    var glow = document.createElementNS(NS, "circle");
+    glow.setAttribute("r", "19");
+    glow.setAttribute("class", "bw-glow");
+    glow.style.animationDelay = (i * 0.3).toFixed(1) + "s";
+    g.appendChild(glow);
+
+    var inner = document.createElementNS(NS, "g");
+    inner.setAttribute("class", "bw-rzin");
+    var scale = document.createElementNS(NS, "g");
+    scale.setAttribute("transform", "scale(1.25)");
+    var use = document.createElementNS(NS, "use");
+    use.setAttribute("href", "#bw-roseg");
+    scale.appendChild(use);
+    inner.appendChild(scale);
+    g.appendChild(inner);
+
+    var hit = document.createElementNS(NS, "circle");
+    hit.setAttribute("r", "26");
+    hit.setAttribute("fill", "transparent");
+    g.appendChild(hit);
+
+    var tick = document.createElementNS(NS, "text");
+    tick.setAttribute("class", "bw-tick");
+    tick.setAttribute("text-anchor", "middle");
+    tick.setAttribute("y", "-22");
+    tick.textContent = "✨";
+    g.appendChild(tick);
+
+    var label = document.createElementNS(NS, "text");
+    label.setAttribute("class", "bw-rose-label");
+    label.setAttribute("text-anchor", "middle");
+    label.setAttribute("direction", "rtl");
+    label.setAttribute("y", "35");
+    label.textContent = spot.name;
+    g.appendChild(label);
+
+    function activate() {
+      if (g.getAttribute("class").indexOf("bw-done") === -1) {
+        g.setAttribute("class", "bw-rz bw-done");
+        openedCount++;
+        updateCount();
+        if (openedCount === total) {
+          setTimeout(function () {
+            $("bw-final").textContent = C.finalMessage;
+            shower();
+          }, 600);
+        }
+      }
+      openPop(i);
+    }
+    g.addEventListener("click", activate);
+    g.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(); }
+    });
+    gRz.appendChild(g);
+  }
+
+  for (j = 0; j !== total; j++) { makeRose(j); }
+
+  /* ---------- 6 frame: avatar + Arabic naam ---------- */
+  var grid = $("bw-grid");
+
+  function avatarSVG(p) {
+    var skin = p.skin || "#f7d3b4";
+    var face = '<ellipse cx="60" cy="66" rx="25" ry="29" fill="' + skin + '"/>';
+    var feat =
+      '<circle cx="50" cy="68" r="3.2" fill="#3b2630"/><circle cx="70" cy="68" r="3.2" fill="#3b2630"/>' +
+      '<circle cx="51" cy="67" r="1" fill="#fff"/><circle cx="71" cy="67" r="1" fill="#fff"/>' +
+      '<path d="M44 60 Q50 56 56 59 M64 59 Q70 56 76 60" stroke="#3b2630" stroke-width="2" fill="none" stroke-linecap="round"/>' +
+      '<circle cx="43" cy="78" r="5" fill="#ff9fb4" opacity=".5"/><circle cx="77" cy="78" r="5" fill="#ff9fb4" opacity=".5"/>' +
+      '<path d="M52 80 Q60 88 68 80" stroke="#b0405a" stroke-width="2.5" fill="none" stroke-linecap="round"/>';
+    var s = '<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">';
+
+    if (p.type === "girl") {
+      s += '<path d="M14 140 C14 108 36 96 60 96 C84 96 106 108 106 140 Z" fill="' + p.cloth + '"/>' +
+           '<path d="M60 14 C30 14 20 40 22 70 C23 92 34 104 46 108 L74 108 C86 104 97 92 98 70 C100 40 90 14 60 14Z" fill="' + p.hij + '"/>' +
+           '<path d="M30 100 C40 114 80 114 90 100 L98 130 C80 140 40 140 22 130Z" fill="' + p.hij + '"/>' +
+           face + feat +
+           '<path d="M34 62 C34 36 48 30 60 30 C72 30 86 36 86 62 C80 50 70 44 60 44 C50 44 40 50 34 62Z" fill="' + p.hij + '"/>';
+    } else {
+      s += '<path d="M14 140 C14 108 36 96 60 96 C84 96 106 108 106 140 Z" fill="' + p.cloth + '"/>' +
+           '<rect x="52" y="88" width="16" height="16" fill="' + skin + '"/>' +
+           '<path d="M46 98 L60 112 L74 98" fill="#ffffff" opacity=".92"/>' +
+           '<circle cx="35" cy="68" r="5" fill="' + skin + '"/><circle cx="85" cy="68" r="5" fill="' + skin + '"/>' +
+           face + (p.beard ? '<path d="M39 76 Q41 91 60 97 Q79 91 81 76 Q75 84 69 85 Q60 89 51 85 Q45 83 39 76Z" fill="#49332f" opacity=".34"/><g fill="#49332f" opacity=".42"><circle cx="45" cy="83" r="1.1"/><circle cx="50" cy="88" r="1"/><circle cx="56" cy="91" r="1"/><circle cx="64" cy="91" r="1"/><circle cx="70" cy="88" r="1"/><circle cx="75" cy="83" r="1.1"/></g>' : '') + feat +
+           '<path d="M36 52 C42 46 78 46 84 52 L84 57 C76 50 44 50 36 57Z" fill="#2b1b17"/>' +
+           '<path d="M34 50 C34 30 46 22 60 22 C74 22 86 30 86 50 Z" fill="#ffffff" stroke="#e7d6e2" stroke-width="1.5"/>' +
+           '<path d="M35 44 H85" stroke="' + p.cloth + '" stroke-width="3"/>' +
+           '<circle cx="48" cy="35" r="1.8" fill="' + p.cloth + '"/><circle cx="60" cy="31" r="1.8" fill="' + p.cloth + '"/><circle cx="72" cy="35" r="1.8" fill="' + p.cloth + '"/>';
+    }
+    return s + '</svg>';
+  }
+
+  var gi;
+  for (gi = 0; gi !== C.people.length; gi++) {
+    var pp = C.people[gi];
+    var fr = document.createElement("div");
+    fr.className = "bw-fr";
+    fr.style.background = "linear-gradient(160deg," + pp.bg[0] + "," + pp.bg[1] + ")";
+
+    var art = document.createElement("div");
+    art.className = "bw-art";
+    if (C.photos[gi]) {
+      var im = document.createElement("img");
+      im.src = C.photos[gi];
+      im.alt = pp.name;
+      art.className = "bw-art bw-photo";
+      art.appendChild(im);
+    } else {
+      art.innerHTML = avatarSVG(pp);
+    }
+
+    var nm = document.createElement("div");
+    nm.className = "bw-nm";
+    nm.setAttribute("dir", "rtl");
+    nm.setAttribute("lang", "ur");
+    nm.textContent = pp.name;
+
+    fr.appendChild(art);
+    fr.appendChild(nm);
+    grid.appendChild(fr);
+  }
+
+  /* ---------- typing love letter ---------- */
+  var text = C.letter.replace(/\{name\}/g, C.herName);
+  var typeEl = $("bw-type");
+  var started = false;
+
+  function typeIt(n) {
+    typeEl.textContent = text.slice(0, n);
+    if (n !== text.length) {
+      setTimeout(function () { typeIt(n + 1); }, 42);
+    }
+  }
+
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting && !started) { started = true; typeIt(0); }
+      });
+    }, { root: root, threshold: 0.35 });
+    io.observe($("bw-lsec"));
+  } else {
+    typeEl.textContent = text;
+  }
+})();
+
+  /* ---------- 100 languages: reliable gift interaction ---------- */
+  (function(){
+    var source = document.querySelectorAll('#bw-love-source .bw-love-grid span');
+    var entries = Array.prototype.map.call(source, function(node){
+      var raw = node.textContent.trim();
+      var cut = raw.indexOf(' — ');
+      return {language: cut >= 0 ? raw.slice(0, cut) : 'Love', message: cut >= 0 ? raw.slice(cut + 3) : raw};
+    });
+    var index = 0;
+    function render(){
+      var item = entries[index];
+      document.getElementById('bw-love-language').textContent = item.language;
+      document.getElementById('bw-love-message').textContent = item.message;
+      document.getElementById('bw-love-count').textContent = (index + 1) + ' / ' + entries.length;
+      document.getElementById('bw-love-prev').disabled = index === 0;
+      document.getElementById('bw-love-next').textContent = index === entries.length - 1 ? 'Again from start 💗' : 'Next ❤️';
+    }
+    window.bwOpenLoveGift = function(){
+      var gift = document.getElementById('bw-love-gift');
+      var box = document.getElementById('bw-gift-open');
+      var card = document.getElementById('bw-love-card');
+      if (!gift || !box || !card || !entries.length || gift.hidden || box.classList.contains('bw-opening')) return;
+      box.classList.add('bw-opening');
+      window.setTimeout(function(){
+        gift.hidden = true;
+        card.hidden = false;
+        index = 0;
+        render();
+        card.scrollIntoView({behavior:'smooth', block:'center'});
+      }, 550);
+    };
+    var box = document.getElementById('bw-gift-open');
+    /* Use a real event listener: inline handlers may be stripped by Blogger/mobile browsers. */
+    box.addEventListener('click', function(){ window.bwOpenLoveGift(); });
+    box.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); window.bwOpenLoveGift(); }
+    });
+    document.getElementById('bw-love-prev').addEventListener('click', function(){if(index > 0){index--;render();}});
+    document.getElementById('bw-love-next').addEventListener('click', function(){index = index === entries.length - 1 ? 0 : index + 1;render();});
+  })();
+
+</script>
